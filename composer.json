@@ -17,6 +17,7 @@
         "se7enxweb/ezscriptmonitor-ls": "self.version"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "se7enxweb/expqueue" },
         "exponential-extension-name": "ezscriptmonitor",
         "ezpublish-legacy-extension-name": "ezscriptmonitor"
     }

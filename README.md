@@ -7,3 +7,5 @@ Supports running the following in the background:
 - Subtree removal *(depends on patch for ezpublish-legacy as found in patches/trunk)*
 
 For further information, see `doc/`.
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by se7enxweb/expqueue).
